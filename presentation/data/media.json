@@ -1,0 +1,155 @@
+[
+ {
+  "id": "evo-city3d",
+  "src": "media/evo-city3d.webp",
+  "w": 1280,
+  "h": 800,
+  "caption": "Immersive city view with synthetic accuracy radius (V3/V4 era)",
+  "provenance": "Historical local build · apps/web/docs/immersive/screens",
+  "public": false
+ },
+ {
+  "id": "evo-dplus",
+  "src": "media/evo-dplus.webp",
+  "w": 1440,
+  "h": 900,
+  "caption": "Atelier D+ hero: implemented handset scene",
+  "provenance": "Historical local build · apps/web/docs/perf",
+  "public": false
+ },
+ {
+  "id": "evo-cinematic",
+  "src": "media/evo-cinematic.webp",
+  "w": 1440,
+  "h": 900,
+  "caption": "Cinematic hero frame study",
+  "provenance": "Design study · docs/design/cinematic",
+  "public": false
+ },
+ {
+  "id": "evo-atelier",
+  "src": "media/evo-atelier.webp",
+  "w": 1440,
+  "h": 900,
+  "caption": "Concept A: Obsidian Atelier",
+  "provenance": "Design concept render · not shipped as-is",
+  "public": false
+ },
+ {
+  "id": "evo-signal",
+  "src": "media/evo-signal.webp",
+  "w": 1440,
+  "h": 900,
+  "caption": "Concept B: Signal Cathedral",
+  "provenance": "Design concept render · not shipped as-is",
+  "public": false
+ },
+ {
+  "id": "evo-handset",
+  "src": "media/evo-handset.webp",
+  "w": 1440,
+  "h": 1584,
+  "caption": "Handset app: one instrument, three readings",
+  "provenance": "Historical local build · docs/design/screenshots",
+  "public": false
+ },
+ {
+  "id": "omega-edinburgh",
+  "src": "media/omega-edinburgh.webp",
+  "w": 1280,
+  "h": 900,
+  "caption": "OMEGA regional 2D partition: Edinburgh",
+  "provenance": "Local QA · OMEGA c983cb7 era",
+  "public": false
+ },
+ {
+  "id": "omega-globe",
+  "src": "media/omega-globe.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "OMEGA Global Atlas world overview",
+  "provenance": "Local QA · OMEGA c983cb7 era",
+  "public": false
+ },
+ {
+  "id": "omega-zurich",
+  "src": "media/omega-zurich.webp",
+  "w": 1280,
+  "h": 800,
+  "caption": "V3.1 Cesium regional 3D: Zurich buildings on terrain",
+  "provenance": "Local QA · V3.1 regional window",
+  "public": false
+ },
+ {
+  "id": "pub-globe",
+  "src": "media/pub-globe.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "FireHarmonics globe at rest, 2D Earth mode",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-handoff",
+  "src": "media/pub-handoff.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "Earth2D hand-over: globe becomes the map at the same centre and scale",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-deep",
+  "src": "media/pub-deep.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "Earth2D after the hand-over, regional map",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-mobile",
+  "src": "media/pub-mobile.webp",
+  "w": 390,
+  "h": 429,
+  "caption": "Earth2D hand-over at 390 x 844",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-london",
+  "src": "media/pub-london.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "London at z15: roads, names, rail, parks, water",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-sydney",
+  "src": "media/pub-sydney.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "Sydney at z15",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-lagos",
+  "src": "media/pub-lagos.webp",
+  "w": 1280,
+  "h": 860,
+  "caption": "Lagos at z15",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ },
+ {
+  "id": "pub-earth3d",
+  "src": "media/pub-earth3d.webp",
+  "w": 842,
+  "h": 492,
+  "caption": "Earth3D near field after the zoom edge (terrain not admitted, ellipsoid)",
+  "provenance": "Public site capture · 29 Nov 2026 · revision d16bcba",
+  "public": true
+ }
+]

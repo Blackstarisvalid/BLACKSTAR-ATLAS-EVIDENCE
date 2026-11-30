@@ -1,0 +1,50 @@
+{
+ "schema": "blackstar.titan.public-release/1",
+ "release_commander": "B",
+ "at_utc": "2026-11-30T17:11:20Z",
+ "change": "Global Atlas engine (FireHarmonics globe, Earth2D streets, Earth3D near field) inside the /app Locate map viewport, DEMO reports only",
+ "commit": "c4eb7101398ef7c3b1497b5352d1474c46d95ef8",
+ "public": {
+  "url": "https://blackstar-atlas-preview.opirverdi.workers.dev/app/map",
+  "worker": "blackstar-atlas-preview",
+  "version": "1981f4d0-6536-42ad-ab76-e593708f6511",
+  "deployment": "b5f36d54-2490-45eb-ba10-3f8a7dba83f3",
+  "release_identity": {
+   "revision": "c4eb7101398ef7c3b1497b5352d1474c46d95ef8",
+   "buildId": "MlXtxl_9bogU0NWhZpYUD",
+   "mode": "synthetic-demo",
+   "archiveCount": 26
+  },
+  "workers_build": "3429ac18-4cc3-4f07-ab1c-c35441c64d9a (trigger d4dba820, branch agent-b/public-release, deploy-public guard, PREVIEW_ACCESS=public-synthetic)",
+  "rollback": {
+   "version": "0d8b14ba-6557-4220-ac54-69f2662c680b",
+   "deployment": "67cee1ea-742f-406d-a81d-3ed06f005a23",
+   "revision": "d16bcba7276d7332b945e7690b4a420550fd9f07",
+   "how": "wrangler rollback / Cloudflare dashboard to 0d8b14ba; earlier fallback d6ad7817"
+  }
+ },
+ "staging": {
+  "version": "1154a98f-f71a-4818-b571-f12083fbf44a",
+  "deployment": "5e387a52-7da0-4918-9ed0-ee05db76365b",
+  "workers_build": "5d96d86f-2ef9-49ae-8827-3921d6e0c5f1 (trigger ce4c3de0, branch agent-a/titan-final-delivery)",
+  "auth": "Basic, preserved (401 on /, /app/map, /global-atlas without credentials)"
+ },
+ "acceptance": {
+  "staging_owner_run": "WAIVED by the owner in chat on 2026-11-30 ('full permission'); replaced by the live checks below with rollback ready",
+  "local": "tsc, eslint clean; vitest 147/147; apps/web/tests/app-map.mjs 9/9 desktop and mobile",
+  "public_live": {
+   "app_map_site_test": "PASS 9/9 desktop (1440x900) and mobile (390x844): opens on globe at report, no third-party request on open, Earth2D hand-over to streets, marker + 48 m geodesic radius, Recenter to exact coordinates (z18.18 desktop / z17.06 mobile), Earth3D via existing 2D/3D switch, device switch moves marker, /global-atlas 200 with globe, 0 page errors",
+   "outside_map_visual_diff_vs_d16bcba": "map and panel rectangles identical; mobile 1 px changed outside the map; desktop changes confined to the report panel (Map data notes text, timestamps)",
+   "routes": "/_preview-release c4eb710, /global-atlas 200, /app/map 307 to demo sign-in (unchanged)"
+  }
+ },
+ "policy": [
+  "Real (non-DEMO) reports keep the previous privacy-reviewed engines; OpenFreeMap is not reviewed for real device areas",
+  "Street map created only when the user zooms toward the hand-over: opening /app/map makes no third-party request",
+  "CSP tile hosts (tiles.openfreemap.org, tiles.mapterhorn.com) added for /app/map and /app/devices/[id]/map only"
+ ],
+ "known_limits": [
+  "Earth3D near field reached in one software-rendered run but not in another before the scripted timeout; it renders on the live site (screenshot)",
+  "Trail and building/terrain layer toggles are hidden for DEMO reports (not supported by the Global Atlas engine)"
+ ]
+}

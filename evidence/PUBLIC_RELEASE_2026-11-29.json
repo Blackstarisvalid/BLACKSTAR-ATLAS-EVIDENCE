@@ -1,0 +1,49 @@
+{
+ "schema": "blackstar.titan.public-release/1",
+ "release_commander": "B",
+ "at_utc": "2026-11-29T19:12:40Z",
+ "public": {
+  "url": "https://blackstar-atlas-preview.opirverdi.workers.dev/global-atlas",
+  "worker": "blackstar-atlas-preview",
+  "version": "0d8b14ba-6557-4220-ac54-69f2662c680b",
+  "release_identity": {
+   "revision": "d16bcba7276d7332b945e7690b4a420550fd9f07",
+   "buildId": "rA6o-VAQ4g1ctgISa2bN6",
+   "mode": "synthetic-demo",
+   "archiveCount": 26
+  },
+  "workers_build": "b96c22b3-3673-4616-a66d-56f4e2f0353b (trigger d4dba820, branch agent-b/public-release, deploy-public guard, PREVIEW_ACCESS=public-synthetic)",
+  "rollback": {
+   "version": "d6ad7817-2a22-45d7-b4b6-657789ab5716",
+   "deployment": "83be17e7-2e4c-4f81-91e6-7700de43cf7a",
+   "how": "wrangler rollback / Cloudflare dashboard to d6ad7817 (see HYPERDRIVE_ROLLBACK.md)"
+  }
+ },
+ "staging": {
+  "version": "13ab4ea4-a97a-41a2-8b03-72eee4b11046",
+  "source": "83fa350 (app identical to d16bcba)",
+  "workers_build": "cb80118c",
+  "auth": "Basic, preserved"
+ },
+ "acceptance": {
+  "staging_authenticated": {
+   "earth2d_roundtrip": "PASS default/reduced/mobile (0 deg, <=0.004%, reversals end on globe, 0 errors)",
+   "earth2d_streets": "PASS London/Sydney/Lagos z15",
+   "earth3d": "PASS desktop+mobile (admitted 0, Earth3D Mapterhorn 0, centre detail, back to globe, 0 errors)"
+  },
+  "public": {
+   "routes": "/global-atlas 200 (was 404), /_preview-release d16bcba, /titan-3d/catalog.json [] (fail-closed), Hobart QA 404",
+   "earth2d_roundtrip": "PASS default/reduced/mobile, 0 errors",
+   "earth2d_streets": "PASS desktop+mobile, 0 errors",
+   "earth3d": "PASS desktop+mobile, admitted 0, Earth3D Mapterhorn 0, 0 errors",
+   "visual": "original FireHarmonics globe (Blue Marble, atmosphere, starfield, borders, credits)"
+  },
+  "independent_E": "requested; pending"
+ },
+ "test_fix": "apps/web/tests/hyperdrive-earth.mjs (C 93552a3 + B scoping): Mapterhorn requests attributed to Earth3D from the 3D Earth click; Earth2D admitted relief recorded separately",
+ "limitations": [
+  "Synthetic demo data; regional API origin not hosted",
+  "Earth3D terrain/buildings not released (fail-closed, disclosed) until A/owner admission",
+  "Planet mirror not hosted; Earth2D uses OpenFreeMap streets"
+ ]
+}

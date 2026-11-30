@@ -1,0 +1,1180 @@
+{
+ "schema": "blackstar.crisp.evidence/1",
+ "prepared": "2026-11-30",
+ "privacy": "Allowlisted extracts and summaries; no raw logs, credential material, storage IDs or personal assessment feedback. Source locators refer to private originals and are not asserted public.",
+ "source_package": "b6bf0e02034de35e68fcffa344b9129ef76fbc3b",
+ "release": {
+  "date": "2026-11-29T19:12:40Z",
+  "public_url": "https://blackstar-atlas-preview.opirverdi.workers.dev/global-atlas",
+  "revision": "d16bcba7276d7332b945e7690b4a420550fd9f07",
+  "mode": "synthetic-demo",
+  "acceptance": {
+   "staging_authenticated": {
+    "earth2d_roundtrip": "PASS default/reduced/mobile (0 deg, <=0.004%, reversals end on globe, 0 errors)",
+    "earth2d_streets": "PASS London/Sydney/Lagos z15",
+    "earth3d": "PASS desktop+mobile (admitted 0, Earth3D Mapterhorn 0, centre detail, back to globe, 0 errors)"
+   },
+   "public": {
+    "routes": "/global-atlas 200 (was 404), /_preview-release d16bcba, /titan-3d/catalog.json [] (fail-closed), Hobart QA 404",
+    "earth2d_roundtrip": "PASS default/reduced/mobile, 0 errors",
+    "earth2d_streets": "PASS desktop+mobile, 0 errors",
+    "earth3d": "PASS desktop+mobile, admitted 0, Earth3D Mapterhorn 0, 0 errors",
+    "visual": "original FireHarmonics globe (Blue Marble, atmosphere, starfield, borders, credits)"
+   },
+   "independent_E": "requested; pending"
+  },
+  "limitations": [
+   "Synthetic demo data; regional API origin not hosted",
+   "Earth3D terrain/buildings not released (fail-closed, disclosed) until A/owner admission",
+   "Planet mirror not hosted; Earth2D uses OpenFreeMap streets"
+  ]
+ },
+ "archive": {
+  "protomaps": {
+   "total_bytes": 139816078848,
+   "parts": 38,
+   "coverage_complete": true,
+   "all_sha256_match": true,
+   "gaps": [],
+   "overlaps": []
+  },
+  "cells": {
+   "objects": 11,
+   "members": 2389,
+   "tar_bytes": 31974850560,
+   "state": "DRIVE_CHECKSUM_VERIFIED + B-token readback + 3 member restores"
+  },
+  "agent_c_verified_bytes": 34663227923
+ },
+ "metrics": [
+  {
+   "id": "public_http",
+   "label": "Public Atlas route HTTP status at release",
+   "value": 200,
+   "unit": "HTTP status",
+   "display_value": "404 → 200",
+   "source": "docs/status/titan-b/release/PUBLIC_RELEASE_B.json",
+   "verified": true,
+   "status": "LIVE_PUBLIC",
+   "note": "Historical B real-browser receipt, not independently re-fetched in this audit."
+  },
+  {
+   "id": "2d_offset",
+   "label": "Earth2D centre offset at handoff",
+   "value": 0,
+   "unit": "degrees",
+   "display_value": "0°",
+   "source": "docs/status/titan-b/release/PUBLIC_RELEASE_B.json; docs/status/titan-b/release/FINAL_INTEGRATION_HANDOFF_B_TO_A.json",
+   "verified": true,
+   "status": "LIVE_PUBLIC",
+   "note": ""
+  },
+  {
+   "id": "2d_scale",
+   "label": "Earth2D maximum measured handoff instant scale error",
+   "value": 0.004,
+   "unit": "percent upper bound",
+   "display_value": "≤0.004%",
+   "source": "docs/status/titan-b/release/PUBLIC_RELEASE_B.json; docs/status/titan-b/hyperdrive/evidence/prod_earth2d_roundtrip_qa.json",
+   "verified": true,
+   "status": "VERIFIED_STAGING",
+   "note": "Instant handoff error; not all animation frames."
+  },
+  {
+   "id": "3d_admitted",
+   "label": "Production-admitted Earth3D products",
+   "value": 0,
+   "unit": "products",
+   "display_value": "0",
+   "source": "docs/status/titan-b/release/PUBLIC_RELEASE_B.json",
+   "verified": true,
+   "status": "LIVE_PUBLIC",
+   "note": "No public terrain or buildings; catalog is fail-closed."
+  },
+  {
+   "id": "planet_bytes",
+   "label": "Canonical Protomaps full-planet archive",
+   "value": 139816078848,
+   "unit": "bytes",
+   "display_value": "139.82 GB",
+   "source": "docs/status/titan-b/overdrive/FINAL_AGENT_B_READY.json",
+   "verified": true,
+   "status": "ARCHIVED_VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "planet_parts",
+   "label": "Canonical Protomaps parts",
+   "value": 38,
+   "unit": "parts",
+   "display_value": "38",
+   "source": "docs/status/titan-b/overdrive/FINAL_AGENT_B_READY.json",
+   "verified": true,
+   "status": "ARCHIVED_VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "overture_objects",
+   "label": "Verified Overture objects",
+   "value": 170,
+   "unit": "objects",
+   "display_value": "170/170",
+   "source": "docs/status/titan-b/overdrive/FINAL_AGENT_B_READY.json",
+   "verified": true,
+   "status": "ARCHIVED_VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "bc_subtotal",
+   "label": "Canonical B/C archive groups subtotal",
+   "value": 317252920856,
+   "unit": "bytes",
+   "display_value": "317.25 GB",
+   "source": "docs/status/titan-b/overdrive/FINAL_AGENT_B_READY.json + docs/status/titan/agent-c/FINAL_AGENT_C_READY.json",
+   "verified": true,
+   "status": "ARCHIVED_VERIFIED",
+   "note": "Sum of recorded archive groups; not a globally deduplicated unique-feature total or total account usage. Excludes D overlapping parts, derivative copies, extra unit versions and unverified later files."
+  },
+  {
+   "id": "vitest",
+   "label": "Combined web Vitest tests",
+   "value": 147,
+   "unit": "passed",
+   "display_value": "147/147",
+   "source": "docs/status/titan-b/release/FINAL_INTEGRATION_HANDOFF_B_TO_A.json",
+   "verified": true,
+   "status": "VERIFIED_CI",
+   "note": ""
+  },
+  {
+   "id": "backend_pass",
+   "label": "Backend pytest passed",
+   "value": 167,
+   "unit": "passed",
+   "display_value": "167",
+   "source": "docs/status/titan-b/release/FINAL_INTEGRATION_HANDOFF_B_TO_A.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "backend_skip",
+   "label": "Backend pytest skipped",
+   "value": 11,
+   "unit": "skipped",
+   "display_value": "11",
+   "source": "docs/status/titan-b/release/FINAL_INTEGRATION_HANDOFF_B_TO_A.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "dynamic_buildings",
+   "label": "Standalone QA dynamic building instances, three locations",
+   "value": 40510,
+   "unit": "buildings",
+   "display_value": "40,510",
+   "source": "docs/status/titan/agent-c/phase5/DYNAMIC_BUILDINGS_ACCEPT.json; docs/status/titan/agent-c/FINAL_AGENT_C_READY.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": "Not public, excludes repeated ellipsoid control; not measured heights."
+  },
+  {
+   "id": "terrain_samples",
+   "label": "Terrain comparison sample size",
+   "value": 640,
+   "unit": "points",
+   "display_value": "640",
+   "source": "docs/status/titan/agent-c/phase5/TERRAIN_BROWSER_ACCEPT.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "terrain_p50",
+   "label": "Absolute renderer/source terrain difference p50",
+   "value": 0.231953064844042,
+   "unit": "m",
+   "display_value": "0.23 m",
+   "source": "docs/status/titan/agent-c/phase5/TERRAIN_BROWSER_ACCEPT.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": "Comparison against source+geoid, not accuracy relative to surveyed ground."
+  },
+  {
+   "id": "terrain_p95",
+   "label": "Absolute renderer/source terrain difference p95",
+   "value": 1.2851943044544214,
+   "unit": "m",
+   "display_value": "1.29 m",
+   "source": "docs/status/titan/agent-c/phase5/TERRAIN_BROWSER_ACCEPT.json",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "terrain_seams",
+   "label": "OMEGA V2/V3.0 shared-edge failures",
+   "value": 41,
+   "unit": "edge pairs",
+   "display_value": "41",
+   "source": "docs/status/omega-final/V3_INTEGRATION_REPORT.md",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "ml_trials",
+   "label": "V5 completed research trials",
+   "value": 540,
+   "unit": "trials",
+   "display_value": "540/540",
+   "source": "docs/status/omega-final/ML_FINAL_DISPOSITION.md",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "ml_reject",
+   "label": "Rejected learned/hybrid candidates",
+   "value": 10,
+   "unit": "candidates",
+   "display_value": "10/10",
+   "source": "docs/status/omega-final/ML_FINAL_DISPOSITION.md",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  },
+  {
+   "id": "ml_calibration",
+   "label": "Adaptive+ extra median calibration",
+   "value": 1.07,
+   "unit": "s",
+   "display_value": "+1.07 s",
+   "source": "docs/status/omega-final/ML_FINAL_DISPOSITION.md",
+   "verified": true,
+   "status": "VERIFIED_LOCAL",
+   "note": ""
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-18 (conversation period; exact first turn time not embedded)",
+   "phase": "Router foundation",
+   "title": "Multi-agent orchestration and handoff",
+   "agents": [
+    "Owner",
+    "A"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-22",
+   "phase": "Device Recovery design",
+   "title": "Website-first pivot",
+   "agents": [
+    "Owner",
+    "A–E"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-23T10:16:11Z",
+   "phase": "Initial integrated demo",
+   "title": "Contract and integration",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "commits": [
+    "e3f83e99de96fe3e54903d78c03590cb4b7c0872"
+   ]
+  },
+  {
+   "date": "2026-11-23 to 24",
+   "phase": "Signal Atlas / Atelier D+",
+   "title": "Iterative design",
+   "agents": [
+    "Owner",
+    "A",
+    "B",
+    "C"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-24T01:13:30Z",
+   "phase": "V3",
+   "title": "ATLAS design and route direction",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "commits": [
+    "260136e008cac2b8476c486fbc121cf38bec403d",
+    "1d9b1f72f46e56457e793a9e619d45e4cd971510"
+   ]
+  },
+  {
+   "date": "2026-11-24T11:47:11Z",
+   "phase": "Mega V4",
+   "title": "Delegated integration",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "commits": [
+    "5e88a7cc2925094b32ceffa2c4731c7e637035e4",
+    "4464aea5f045d7c65ac863e01bd46076ac81efa8",
+    "160ee3bbd6070ffdaa9bee04c950ad1861a29bb9"
+   ]
+  },
+  {
+   "date": "2026-11-24 to 25",
+   "phase": "V5",
+   "title": "Resource and security recovery",
+   "agents": [
+    "Owner",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "commits": [
+    "3916f471",
+    "367b259"
+   ]
+  },
+  {
+   "date": "2026-11-25T18:05:06Z",
+   "phase": "V5 cloud",
+   "title": "Synthetic preview promotion",
+   "agents": [
+    "E",
+    "F",
+    "Owner"
+   ],
+   "commits": [
+    "bbb9246f2e4e7dd44c81d6a5d7ecf525856cfb85",
+    "a434746"
+   ]
+  },
+  {
+   "date": "2026-11-26T14:28:25Z",
+   "phase": "V5 ML research",
+   "title": "Negative result retained",
+   "agents": [
+    "F",
+    "A",
+    "B"
+   ],
+   "commits": [
+    "ebb2cc3",
+    "cd6fa7283886e36d9227d098aa6e390c4a2f2e6d"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "phase": "Global Data V1",
+   "title": "Worldwide data foundation",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-26 to 27",
+   "phase": "global-v2 / V3.1",
+   "title": "Regional pilots and reproducibility",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "commits": [
+    "c983cb7"
+   ]
+  },
+  {
+   "date": "2026-11-27T02:00:30Z",
+   "phase": "OMEGA",
+   "title": "Frozen local RC",
+   "agents": [
+    "F",
+    "A–E"
+   ],
+   "commits": [
+    "c983cb7f230598eb05bee8cbede36b361cf50f21"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "phase": "TITAN Phase II",
+   "title": "Independent infrastructure",
+   "agents": [
+    "Owner",
+    "A–E"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-27 to 28",
+   "phase": "TITAN Phases III–IV",
+   "title": "Evidence audit and cloud batch",
+   "agents": [
+    "A–E"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-28T23:34:25Z",
+   "phase": "TITAN Phase V",
+   "title": "Prepared-source pivot",
+   "agents": [
+    "Owner",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "commits": []
+  },
+  {
+   "date": "2026-11-29T01:20:56Z",
+   "phase": "HYPERDRIVE",
+   "title": "Archive and candidate",
+   "agents": [
+    "D",
+    "B",
+    "C",
+    "E"
+   ],
+   "commits": [
+    "4a4cf7a56feff96334da7286dad4cffcded7d625"
+   ]
+  },
+  {
+   "date": "2026-11-29T15:25:43Z",
+   "phase": "OVERDRIVE",
+   "title": "Source admission and release",
+   "agents": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "commits": [
+    "0062fd66844e50eae47e97b04dff7655ec7918f7",
+    "75f172f2cb432845d4bcae4809576a2c6843004d"
+   ]
+  },
+  {
+   "date": "2026-11-29T17:32:38Z",
+   "phase": "Final consolidation",
+   "title": "Recovery and archives",
+   "agents": [
+    "B",
+    "C",
+    "E"
+   ],
+   "commits": [
+    "5db791e5c9b903936afac6194963f730a60103e3",
+    "3dbebc6df97c49da2a5b6e53ea1ddc723afc48a0"
+   ]
+  },
+  {
+   "date": "2026-11-29T18:23:17Z",
+   "phase": "Staging",
+   "title": "Builds access and exact version",
+   "agents": [
+    "Owner",
+    "A",
+    "B",
+    "C"
+   ],
+   "commits": [
+    "83fa350e57cb168f58c46ff0f464f79bfbf2dc3e"
+   ]
+  },
+  {
+   "date": "2026-11-29T19:12:40Z",
+   "phase": "Public release",
+   "title": "Atlas URL works",
+   "agents": [
+    "B",
+    "Owner"
+   ],
+   "commits": [
+    "d16bcba7276d7332b945e7690b4a420550fd9f07",
+    "70c82607e4df75ee72a1ca5b1f0ea18a41d01cdf"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "phase": "PCP evidence audit",
+   "title": "New archive metadata observed",
+   "agents": [
+    "Documentation"
+   ],
+   "commits": []
+  }
+ ],
+ "architecture": {
+  "nodes": [
+   {
+    "id": "visitor",
+    "label": "Public visitor",
+    "layer": "client",
+    "tech": "browser",
+    "description": "No-login synthetic demo"
+   },
+   {
+    "id": "globe",
+    "label": "FireHarmonicsWorld",
+    "layer": "client",
+    "tech": "React/Three.js/R3F",
+    "description": "One shared far-globe kernel, pinned original, credits"
+   },
+   {
+    "id": "earth2d",
+    "label": "Earth2D",
+    "layer": "client",
+    "tech": "MapLibre GL/PMTiles",
+    "description": "Independent camera, handoff, public streets"
+   },
+   {
+    "id": "earth3d",
+    "label": "Earth3D",
+    "layer": "client",
+    "tech": "Cesium/WebGL",
+    "description": "Independent camera, near view, catalog checks"
+   },
+   {
+    "id": "adapter",
+    "label": "Atlas layer adapter",
+    "layer": "client",
+    "tech": "@blackstar/atlas-layers",
+    "description": "Normalize source layers/styles"
+   },
+   {
+    "id": "ui",
+    "label": "Shared UI",
+    "layer": "client",
+    "tech": "@blackstar/ui/design-tokens/atlas-geo",
+    "description": "Reusable accessible UI/geo packages"
+   },
+   {
+    "id": "edge",
+    "label": "Public Cloudflare Worker",
+    "layer": "edge",
+    "tech": "Next.js/OpenNext/Workers Static Assets",
+    "description": "Guarded synthetic demo"
+   },
+   {
+    "id": "stage",
+    "label": "Protected staging Worker",
+    "layer": "edge",
+    "tech": "Basic-auth gate",
+    "description": "Exact-build tests, not public QA assets"
+   },
+   {
+    "id": "sessions",
+    "label": "Preview sessions",
+    "layer": "edge",
+    "tech": "Durable Object SQLite",
+    "description": "Shared session state and revocation"
+   },
+   {
+    "id": "catalog",
+    "label": "Admission catalog",
+    "layer": "edge",
+    "tech": "JSON / API gate",
+    "description": "Production catalog empty until approved"
+   },
+   {
+    "id": "api",
+    "label": "Local regional API",
+    "layer": "backend",
+    "tech": "FastAPI/Python/PostgreSQL/PostGIS",
+    "description": "Regional intelligence, device and recovery endpoints; not hosted in public demo"
+   },
+   {
+    "id": "android",
+    "label": "Android companion",
+    "layer": "backend",
+    "tech": "Kotlin/Gradle",
+    "description": "Consent/eligibility gates; local/emulator tests, not public control service"
+   },
+   {
+    "id": "repo",
+    "label": "Private GitHub",
+    "layer": "build",
+    "tech": "Git/worktrees",
+    "description": "Contracts, code, source manifests and receipts"
+   },
+   {
+    "id": "ci",
+    "label": "CI",
+    "layer": "build",
+    "tech": "GitHub Actions",
+    "description": "Pinned build, lint, typecheck and tests"
+   },
+   {
+    "id": "workersbuild",
+    "label": "Workers Builds",
+    "layer": "build",
+    "tech": "Wrangler/OpenNext",
+    "description": "Branch-pinned staging and guarded public deploy"
+   },
+   {
+    "id": "gateway",
+    "label": "Resource gateway",
+    "layer": "data",
+    "tech": "CLI/OAuth/API",
+    "description": "Isolated agent auth, budget and job receipts"
+   },
+   {
+    "id": "kaggle",
+    "label": "Kaggle workers",
+    "layer": "data",
+    "tech": "CPU batch jobs",
+    "description": "Pinned source ranges and resumable uploads"
+   },
+   {
+    "id": "packet",
+    "label": "Packet.ai",
+    "layer": "data",
+    "tech": "API/CLI/SSH",
+    "description": "Optional paid compute; B/C archive unused"
+   },
+   {
+    "id": "drive",
+    "label": "Private Drive vault",
+    "layer": "data",
+    "tech": "Resumable Drive API",
+    "description": "Large archive; not public tile CDN"
+   },
+   {
+    "id": "ofm",
+    "label": "OpenFreeMap",
+    "layer": "sources",
+    "tech": "MVT XYZ",
+    "description": "Public live vector streets"
+   },
+   {
+    "id": "planet",
+    "label": "Protomaps planet",
+    "layer": "sources",
+    "tech": "PMTiles",
+    "description": "Archived canonical full source; mirror not hosted"
+   },
+   {
+    "id": "overture",
+    "label": "Overture Maps",
+    "layer": "sources",
+    "tech": "GeoParquet",
+    "description": "Pinned enrichment data"
+   },
+   {
+    "id": "mapterhorn",
+    "label": "Mapterhorn",
+    "layer": "sources",
+    "tech": "Terrarium PMTiles/WebP",
+    "description": "2D visual relief conditional; 3D admission held"
+   },
+   {
+    "id": "national",
+    "label": "National 3D/DEM sources",
+    "layer": "sources",
+    "tech": "3DBAG, Copernicus, PLATEAU, swisstopo",
+    "description": "Local/archive; source-specific permissions"
+   },
+   {
+    "id": "geoid",
+    "label": "EGM2008",
+    "layer": "sources",
+    "tech": "Geoid grid",
+    "description": "Orthometric to approximate ellipsoidal conversion"
+   },
+   {
+    "id": "qa",
+    "label": "Evidence and review",
+    "layer": "build",
+    "tech": "Playwright, Vitest, pytest, manifests",
+    "description": "Environment-specific gates, independent review and rollback"
+   }
+  ],
+  "edges": [
+   {
+    "from": "visitor",
+    "to": "edge",
+    "label": "HTTPS"
+   },
+   {
+    "from": "edge",
+    "to": "globe",
+    "label": "assets and app"
+   },
+   {
+    "from": "edge",
+    "to": "sessions",
+    "label": "opaque preview session state"
+   },
+   {
+    "from": "globe",
+    "to": "earth2d",
+    "label": "centre/scale handover"
+   },
+   {
+    "from": "globe",
+    "to": "earth3d",
+    "label": "independent camera handover"
+   },
+   {
+    "from": "earth2d",
+    "to": "adapter",
+    "label": "style/schema"
+   },
+   {
+    "from": "earth2d",
+    "to": "ofm",
+    "label": "live MVT"
+   },
+   {
+    "from": "earth2d",
+    "to": "planet",
+    "label": "optional range mirror (not hosted)"
+   },
+   {
+    "from": "earth2d",
+    "to": "mapterhorn",
+    "label": "approved visual relief only"
+   },
+   {
+    "from": "earth3d",
+    "to": "catalog",
+    "label": "fail-closed admission"
+   },
+   {
+    "from": "earth3d",
+    "to": "geoid",
+    "label": "local QA conversion"
+   },
+   {
+    "from": "catalog",
+    "to": "api",
+    "label": "private local candidate only"
+   },
+   {
+    "from": "android",
+    "to": "api",
+    "label": "consented local protocol"
+   },
+   {
+    "from": "ui",
+    "to": "globe",
+    "label": "theme and accessibility"
+   },
+   {
+    "from": "repo",
+    "to": "ci",
+    "label": "branch push"
+   },
+   {
+    "from": "ci",
+    "to": "qa",
+    "label": "test evidence"
+   },
+   {
+    "from": "repo",
+    "to": "workersbuild",
+    "label": "pinned trigger"
+   },
+   {
+    "from": "workersbuild",
+    "to": "stage",
+    "label": "protected exact build"
+   },
+   {
+    "from": "qa",
+    "to": "workersbuild",
+    "label": "producer acceptance; independent verdict pending"
+   },
+   {
+    "from": "workersbuild",
+    "to": "edge",
+    "label": "guarded public promotion"
+   },
+   {
+    "from": "gateway",
+    "to": "kaggle",
+    "label": "isolated workload"
+   },
+   {
+    "from": "gateway",
+    "to": "packet",
+    "label": "budget-controlled optional lease"
+   },
+   {
+    "from": "kaggle",
+    "to": "drive",
+    "label": "resumable exact-size upload"
+   },
+   {
+    "from": "planet",
+    "to": "kaggle",
+    "label": "pinned range download"
+   },
+   {
+    "from": "overture",
+    "to": "kaggle",
+    "label": "release objects"
+   },
+   {
+    "from": "mapterhorn",
+    "to": "kaggle",
+    "label": "pinned source"
+   },
+   {
+    "from": "national",
+    "to": "kaggle",
+    "label": "licensed bulk archive"
+   },
+   {
+    "from": "drive",
+    "to": "qa",
+    "label": "metadata/checksum/restore"
+   },
+   {
+    "from": "qa",
+    "to": "repo",
+    "label": "receipts only"
+   }
+  ],
+  "groupings": [
+   "client",
+   "edge",
+   "backend",
+   "build",
+   "data",
+   "sources"
+  ]
+ },
+ "qa": [
+  {
+   "suite": "Initial critical browser/API",
+   "environment": "local",
+   "commit": "e3f83e9",
+   "result": "PASS",
+   "numbers": {
+    "passed": 12,
+    "total": 12
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Agent transcript; not current release."
+  },
+  {
+   "suite": "Mega V4 B experience",
+   "environment": "local",
+   "commit": "68bd610",
+   "result": "PASS",
+   "numbers": {
+    "passed": 19,
+    "total": 19
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Not rerun on 160ee3b due owner stopping tests."
+  },
+  {
+   "suite": "OMEGA terrain gates",
+   "environment": "local",
+   "commit": "c983cb7",
+   "result": "PASS",
+   "numbers": {
+    "accepted": 5,
+    "total": 5,
+    "cesium": 9
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": ""
+  },
+  {
+   "suite": "OMEGA race regression",
+   "environment": "local",
+   "commit": "c983cb7",
+   "result": "PASS",
+   "numbers": {
+    "passed": 12,
+    "total": 12
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": ""
+  },
+  {
+   "suite": "OMEGA emulator",
+   "environment": "Android emulator",
+   "commit": "c983cb7",
+   "result": "PASS",
+   "numbers": {
+    "passed": 8,
+    "total": 8,
+    "cold_ms": 4519
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Not physical handset."
+  },
+  {
+   "suite": "V5 ML research",
+   "environment": "Kaggle CPU / browser",
+   "commit": "ebb2cc3, cd6fa72",
+   "result": "NO-GO",
+   "numbers": {
+    "trials": 540,
+    "rejected": 10,
+    "adaptive_plus_extra_s": 1.07
+   },
+   "status": "NOT_DONE",
+   "notes": "Research completed; learned deployment rejected; Adaptive retained."
+  },
+  {
+   "suite": "Vitest",
+   "environment": "GitHub Actions 46292406395",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "passed": 147,
+    "total": 147
+   },
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "Atlas-layer adapter",
+   "environment": "GitHub Actions 46292406395",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "passed": 14,
+    "total": 14
+   },
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "TypeScript",
+   "environment": "GitHub Actions 46292406395",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "errors": 0
+   },
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "ESLint",
+   "environment": "GitHub Actions 46292406395",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {},
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "Backend pytest",
+   "environment": "local integration",
+   "commit": "3dbebc6",
+   "result": "PASS with skips",
+   "numbers": {
+    "passed": 167,
+    "skipped": 11
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Isolated PostgreSQL tests skipped."
+  },
+  {
+   "suite": "Archive range",
+   "environment": "local integration",
+   "commit": "3dbebc6",
+   "result": "PASS with skip",
+   "numbers": {
+    "passed": 16,
+    "skipped": 1
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": ""
+  },
+  {
+   "suite": "Preview gate",
+   "environment": "CI and public build",
+   "commit": "3dbebc6, d16bcba",
+   "result": "PASS",
+   "numbers": {},
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "Wrangler dry-run",
+   "environment": "CI",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "assets": 1089,
+    "total_upload_KiB": 11065.08,
+    "gzip_KiB": 3104.71
+   },
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "Earth2D roundtrip",
+   "environment": "built app / CI",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "center_offset_deg": 0,
+    "instant_scale_error_pct_upper": 0.004,
+    "canvases": 2,
+    "console_errors": 0
+   },
+   "status": "VERIFIED_CI",
+   "notes": "Default, reduced motion and mobile; rapid reversal returns to globe."
+  },
+  {
+   "suite": "Earth2D streets",
+   "environment": "built app / CI",
+   "commit": "3dbebc6",
+   "result": "PASS",
+   "numbers": {
+    "cities": [
+     "London",
+     "Sydney",
+     "Lagos"
+    ],
+    "zoom": 15,
+    "errors": 0
+   },
+   "status": "VERIFIED_CI",
+   "notes": ""
+  },
+  {
+   "suite": "Dynamic buildings GPU",
+   "environment": "standalone local RTX4060 QA",
+   "commit": "5db791e equivalent code",
+   "result": "PASS",
+   "numbers": {
+    "nicosia": 17417,
+    "zurich": 11125,
+    "hobart": 11968,
+    "total": 40510,
+    "unplaced": 0,
+    "failed_building_tiles": 0
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Not public; QA Mapterhorn, separate control; no claim all console errors universally zero."
+  },
+  {
+   "suite": "Terrain source comparison",
+   "environment": "local browser",
+   "commit": "C phase5",
+   "result": "MEASURED",
+   "numbers": {
+    "points": 640,
+    "p50_m": 0.231953064844042,
+    "p95_m": 1.2851943044544214
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Earlier test also had floating/slab issues: 71 floating >0.5m; 111 slab roofs below terrain. Later per-building fixes separately tested."
+  },
+  {
+   "suite": "National roots",
+   "environment": "local browser",
+   "commit": "C phase5",
+   "result": "MIXED",
+   "numbers": {
+    "three_sites": [
+     "Delft",
+     "Tokyo Station",
+     "Zurich"
+    ]
+   },
+   "status": "VERIFIED_LOCAL",
+   "notes": "Swiss tests had terrain resource 404s; not release verdict."
+  },
+  {
+   "suite": "Exact authenticated Earth2D and Earth3D",
+   "environment": "staging",
+   "commit": "83fa350",
+   "result": "PASS",
+   "numbers": {
+    "offset_deg": 0,
+    "instant_scale_error_pct_upper": 0.004,
+    "errors": 0,
+    "admitted_3d": 0
+   },
+   "status": "VERIFIED_STAGING",
+   "notes": "B producer run, E pending."
+  },
+  {
+   "suite": "Public route and Earth2D/3D checks",
+   "environment": "public",
+   "commit": "d16bcba",
+   "result": "PASS",
+   "numbers": {
+    "http_atlas": 200,
+    "admitted_3d": 0,
+    "hobart_qa_http": 404,
+    "errors": 0
+   },
+   "status": "LIVE_PUBLIC",
+   "notes": "At 29 Nov release; no fresh independent endpoint access from documentation environment."
+  },
+  {
+   "suite": "Final independent E verdict",
+   "environment": "public/staging exact build",
+   "commit": "d16bcba",
+   "result": "PENDING",
+   "numbers": {},
+   "status": "PENDING",
+   "notes": ""
+  }
+ ],
+ "provenance": [
+  {
+   "record": "PUBLIC_RELEASE_B.json",
+   "commit": "70c82607e4df75ee72a1ca5b1f0ea18a41d01cdf",
+   "blob": "ddccc28063e594129c8ca2e2faaf714780e6fa8b"
+  },
+  {
+   "record": "FINAL_AGENT_B_READY.json",
+   "commit": "e5c31688c249a78ac09c6927c20be37d6346dc0e",
+   "blob": "c630fba978c1dce687afd184f9beb5c011dee2b6"
+  },
+  {
+   "record": "FINAL_AGENT_C_READY.json",
+   "commit": "366b4b30542696d0c590c1f39134ddf9f26d2190",
+   "blob": "58e952889220746c17368d19257c91f8bfc79dad"
+  }
+ ]
+}

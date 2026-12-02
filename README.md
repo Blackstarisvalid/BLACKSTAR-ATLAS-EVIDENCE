@@ -25,7 +25,6 @@ BLACKSTAR ATLAS is a demonstration website for consent-based phone recovery with
 | [screenshots/](screenshots/) | Captures of the public website with dates and revisions |
 | [presentation/](presentation/) | Static export of the interactive presentation |
 | [SOURCES.md](SOURCES.md) | Where each record comes from, and third-party credits |
-| [AI-ASSISTANCE.md](AI-ASSISTANCE.md) | Who did what: student, AI agents, and this evidence pack |
 
 ## Limits
 The public site is a synthetic demo; it does not locate real phones. Archived datasets are private and are not public map coverage. Most tests are producer tests by the agent that built the change; an independent review remained pending at release.

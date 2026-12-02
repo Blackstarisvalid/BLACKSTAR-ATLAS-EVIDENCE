@@ -3,8 +3,7 @@
 Evidence for an independent, AI-assisted software project carried out by a first-year Informatics student at the University of Edinburgh (Informatics 1 — Critical Skills and Practice). This repository is evidence of engagement, not an assessed reflection, and it is not the project's source code.
 
 ## What the project was
-BLACKSTAR ATLAS is a demonstration website for consent-based phone recovery with a worldwide map: a 3D globe that hands over to street maps (Earth2D) or to terrain and buildings (Earth3D). The student defined the requirements, coordinated six AI coding agents working in separate Git branches, reviewed their results and authorised releases. The AI agents wrote and tested almost all of the code. See [AI-ASSISTANCE.md](AI-ASSISTANCE.md).
-
+BLACKSTAR ATLAS is a demonstration website for consent-based phone recovery with a worldwide map: a 3D globe that hands over to street maps (Earth2D) or to terrain and buildings (Earth3D). I defined the requirements, coordinated six AI coding agents working in separate Git branches, reviewed their results and authorised releases.
 ## Dates
 - Week 9 (16–20 Nov 2026): planning of the multi-agent workflow began around 18 November.
 - 22 Nov: the website-first project direction was chosen.
